@@ -1,0 +1,11 @@
+﻿  bibliyaa.cpp
+C:\temp\proekts\bibliyaa\bibliyaa\Library.h(96,26): warning C4267: return: преобразование из "size_t" в "int"; возможна потеря данных
+  (компиляция исходного файла "bibliyaa.cpp")
+  
+  Book.cpp
+  Library.cpp
+C:\temp\proekts\bibliyaa\bibliyaa\Library.h(96,26): warning C4267: return: преобразование из "size_t" в "int"; возможна потеря данных
+  (компиляция исходного файла "Library.cpp")
+  
+  Создание кода...
+  bibliyaa.vcxproj -> C:\temp\proekts\bibliyaa\x64\Debug\bibliyaa.exe
